@@ -29,3 +29,6 @@ OK double-entry-ledger cash=7500
 ## When not to use it
 - When a simple balance column is enough and there is no audit or reconciliation need.
 - For concurrent writers; nothing here is thread-safe.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

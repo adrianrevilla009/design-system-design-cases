@@ -29,3 +29,6 @@ OK feed-fan-out writeOps=7
 ## When not to use it
 - When authors have very large follower counts and you push to everyone; use pull or the hybrid.
 - When feed order must be ranked, not just chronological.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

@@ -29,3 +29,6 @@ OK audit-log
 ## When not to use it
 - When the threat is only accidental change and database permissions already prevent edits.
 - When you must be able to erase personal data on request; a chain makes deletion visible by design.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

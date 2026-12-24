@@ -29,3 +29,6 @@ OK url-shortener ids=4c92,4c93 storeReads=2
 ## When not to use it
 - When links must be unguessable or custom-named; use random or user-chosen slugs with a uniqueness check.
 - When you need expiry, analytics or deletion; this has none of them.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

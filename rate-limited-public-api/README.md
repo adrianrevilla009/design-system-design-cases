@@ -30,3 +30,6 @@ OK rate-limited-public-api
 ## When not to use it
 - When you need a hard cap per fixed window (such as monthly quotas); use a counter instead.
 - When bursts must be forbidden entirely; use a leaky bucket or fixed spacing.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

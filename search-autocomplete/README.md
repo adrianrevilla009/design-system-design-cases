@@ -29,3 +29,6 @@ OK search-autocomplete
 ## When not to use it
 - When you need fuzzy or full-text matching; use a search engine.
 - When the term set changes constantly; rebuilding top-K per node gets expensive.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

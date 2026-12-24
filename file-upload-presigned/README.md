@@ -31,3 +31,6 @@ OK file-upload-presigned
 ## When not to use it
 - When uploads must be scanned or transformed before being accepted; route them through a service instead.
 - When you need resumable or multipart uploads; this models a single request only. No real object store was used.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)

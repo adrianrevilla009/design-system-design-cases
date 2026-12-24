@@ -29,3 +29,6 @@ OK notification-service backoff=[100, 200, 100, 200, 100, 200]
 ## When not to use it
 - When a message must not be sent twice; retries here can duplicate a send if a failure was reported after delivery.
 - For very high volume; there is no queue, rate limit or per-user throttling.
+
+---
+[Back to the index](../README.md) · [Source: `Main.java`](./Main.java)
